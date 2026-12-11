@@ -1,10 +1,10 @@
 # Roadmap
 
-Ideas and future directions for gitglimpse. Community input welcome — open an issue or discussion to suggest features.
+Ideas and future directions for gitGlimpse. Community input welcome — open an issue to suggest features.
 
 ## Done
 
-- [x] GitHub Action for automatic PR summaries — run gitglimpse in CI and post context as a PR comment
+- [x] GitHub Action for automatic PR summaries — run gitGlimpse in CI and post context as a PR comment
 - [x] Changelog generation from tagged releases — `glimpse changelog` groups commits by Conventional Commits type
 
 ## Planned
@@ -27,4 +27,4 @@ Ideas and future directions for gitglimpse. Community input welcome — open an 
 
 ---
 
-Have an idea? Open a [discussion](https://github.com/dino-zecevic/gitglimpse/discussions).
+Have an idea? Open an [issue](https://github.com/dino-zecevic/gitglimpse/issues).

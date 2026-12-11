@@ -1,4 +1,4 @@
-# Contributing to gitglimpse
+# Contributing to gitGlimpse
 
 Thanks for your interest. Contributions are welcome.
 
@@ -7,7 +7,7 @@ Thanks for your interest. Contributions are welcome.
 ## Setup
 
 ```bash
-git clone https://github.com/dino/gitglimpse.git
+git clone https://github.com/dino-zecevic/gitglimpse.git
 cd gitglimpse
 pip install -e ".[llm]"
 ```

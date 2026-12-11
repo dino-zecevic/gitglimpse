@@ -1,6 +1,6 @@
-# gitglimpse
+# gitGlimpse
 
-Extract structured context from your git history — PR descriptions, standups, weekly reports, and LLM-ready JSON.
+Extract structured context from your git history — PR descriptions, standups, weekly reports, changelogs, and LLM-ready JSON.
 
 ## Install
 
@@ -10,7 +10,7 @@ pip install gitglimpse
 
 ## What it does
 
-gitglimpse reads your git log, groups commits into logical tasks, filters noise, extracts ticket IDs from branch names, and outputs structured context — as formatted text or clean JSON.
+gitGlimpse reads your git log, groups commits into logical tasks, filters noise, extracts ticket IDs from branch names, and outputs structured context — as formatted text or clean JSON.
 
 ## Commands
 
@@ -18,6 +18,7 @@ gitglimpse reads your git log, groups commits into logical tasks, filters noise,
 glimpse pr                          # PR summary from current branch
 glimpse standup                     # daily context from recent commits
 glimpse week                        # weekly summary grouped by day
+glimpse changelog                   # release changelog from latest tag to HEAD
 glimpse init                        # generate Claude Code / Cursor slash commands
 glimpse config setup                # interactive configuration
 ```
@@ -28,7 +29,8 @@ glimpse config setup                # interactive configuration
 - **Ticket detection** — branch names like `feature/PROJ-123` are parsed automatically
 - **Multi-project** — run from a parent directory to aggregate across repos
 - **LLM-optional** — works instantly without AI, or connect Ollama / OpenAI / Anthropic / Gemini for richer output
-- **Editor integration** — slash commands for Claude Code and Cursor
+- **Changelog generation** — commits between two tags or refs (`--from` / `--to`) grouped by Conventional Commits type, with breaking changes listed first; template, Markdown, or JSON output, and `-o` to write to a file
+- **Editor integration** — slash commands for Claude Code and Cursor (`/standup`, `/pr`, `/week`, `/report`, `/changelog`)
 - **GitHub Action** — auto-generate PR context on every pull request
 - **JSON output** — every command supports `--json` for pipelines and LLM workflows
 

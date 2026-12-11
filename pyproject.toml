@@ -5,9 +5,9 @@ build-backend = "hatchling.build"
 [project]
 name = "gitglimpse"
 version = "0.1.8"
-description = "Extract structured context from your git history — PR descriptions, standups, weekly reports, and LLM-ready JSON."
+description = "Extract structured context from your git history — PR descriptions, standups, weekly reports, changelogs, and LLM-ready JSON."
 readme = "PYPI_README.md"
-authors = [{ name = "Dino" }]
+authors = [{ name = "Dino Zečević" }]
 license = { text = "MIT" }
 requires-python = ">=3.11"
 keywords = ["git", "standup", "developer-tools", "cli"]
