@@ -1,4 +1,4 @@
-# gitglimpse Reference
+# gitGlimpse Reference
 
 > Version 0.1.8 | Python 3.11+ | MIT License
 

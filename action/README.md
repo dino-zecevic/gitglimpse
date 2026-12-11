@@ -1,6 +1,6 @@
-# gitglimpse PR Context Action
+# gitGlimpse PR Context Action
 
-Auto-generate structured PR descriptions from your git history. Part of [gitglimpse](https://github.com/dino-zecevic/gitglimpse).
+Auto-generate structured PR descriptions from your git history. Part of [gitGlimpse](https://github.com/dino-zecevic/gitglimpse).
 
 ## Basic usage (template mode)
 ```yaml
@@ -20,7 +20,7 @@ jobs:
         with:
           fetch-depth: 0
       - run: git fetch origin main:main
-      - uses: dino-zecevic/gitglimpse@main
+      - uses: dino-zecevic/gitglimpse@v0.1.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
@@ -31,7 +31,7 @@ Works out of the box — no API key needed. Uses commit messages and file paths 
 
 Add your API key as a [GitHub secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets) and specify the provider:
 ```yaml
-      - uses: dino-zecevic/gitglimpse@main
+      - uses: dino-zecevic/gitglimpse@v0.1.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           llm-provider: openai
@@ -57,7 +57,7 @@ If no API key is provided, the action silently falls back to template mode — i
 
 ## What it does
 
-On every PR, gitglimpse:
+On every PR, gitGlimpse:
 1. Analyzes the commits on your branch
 2. Groups them into logical tasks
 3. Extracts ticket IDs from branch names

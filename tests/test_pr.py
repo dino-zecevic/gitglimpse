@@ -265,7 +265,7 @@ class TestApplyProviderOverride:
         assert cfg.llm_model == "gpt-4o"
 
     def test_unknown_provider_exits(self) -> None:
-        from click.exceptions import Exit
+        import typer
         cfg = Config()
-        with pytest.raises(Exit):
+        with pytest.raises(typer.Exit):
             _apply_provider_override(cfg, "invalid-provider", None)

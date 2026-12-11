@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="docs/gitglimpse.png" alt="gitglimpse" width="120">
-  <h3>gitglimpse</h3>
-  <p>Extract structured context from your git history — PR descriptions, standups, weekly reports, and LLM-ready JSON.</p>
+  <img src="docs/gitglimpse.png" alt="gitGlimpse" width="120">
+  <h3>gitGlimpse</h3>
+  <p>Extract structured context from your git history — PR descriptions, standups, weekly reports, changelogs, and LLM-ready JSON.</p>
 
   [![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
   [![PyPI](https://img.shields.io/pypi/v/gitglimpse?style=for-the-badge)](https://pypi.org/project/gitglimpse/)
@@ -45,7 +45,7 @@
 
 AI generates more code changes than ever, across more files. Git tracks what changed, but not in a structured form that's easy to act on.
 
-gitglimpse reads your git history, filters noise, groups commits into logical tasks, extracts ticket IDs, and outputs structured context that humans and AI tools can consume.
+gitGlimpse reads your git history, filters noise, groups commits into logical tasks, extracts ticket IDs, and outputs structured context that humans and AI tools can consume.
 
 > A context extraction layer for your codebase.
 
@@ -173,7 +173,7 @@ jobs:
         with:
           fetch-depth: 0
       - run: git fetch origin main:main
-      - uses: dino-zecevic/gitglimpse@main
+      - uses: dino-zecevic/gitglimpse@v0.1.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 ```
@@ -181,7 +181,7 @@ jobs:
 ### With LLM
 
 ```yaml
-      - uses: dino-zecevic/gitglimpse@main
+      - uses: dino-zecevic/gitglimpse@v0.1.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           llm-provider: openai
@@ -271,7 +271,7 @@ Approximate effort based on commit timing patterns. Gaps under 2 hours count as 
 
 ### Diff Analysis
 
-With `--context both` or `--context diffs`, gitglimpse collects actual code diffs and sends them to the LLM for richer, more accurate summaries.
+With `--context both` or `--context diffs`, gitGlimpse collects actual code diffs and sends them to the LLM for richer, more accurate summaries.
 
 ### Vague Message Handling
 
@@ -288,7 +288,7 @@ cd ~/projects
 glimpse standup
 ```
 
-gitglimpse auto-detects git repos in subdirectories, merges timelines, and groups by project or task.
+gitGlimpse auto-detects git repos in subdirectories, merges timelines, and groups by project or task.
 
 ```bash
 glimpse standup --repos "api,frontend,landing"   # explicit repos
@@ -353,6 +353,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 <div align="center">
 
-Built by [Dino](https://dinoze.dev) · [gitglimpse.com](https://gitglimpse.com)
+Built by [Dino Zečević](https://dinoze.dev) · [gitglimpse.com](https://gitglimpse.com)
 
 </div>
